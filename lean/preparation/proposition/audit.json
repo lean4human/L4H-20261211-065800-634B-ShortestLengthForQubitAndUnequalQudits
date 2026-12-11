@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Second dimension two is allowed. Equality with the third belongs to the first branch. The third dimension is unbounded above.",
+      "clause": "dimension-domain",
+      "conclusion": "The two antecedents govern both attainment and the lower bound for each allowed pair.",
+      "definitions": "The dimensions determine the first factor of size two and the two variable factor sizes in order.",
+      "dependencies": "Page thirteen orders the dimensions and page eighteen states the branch following Table Twelve.",
+      "hypotheses": "The lower bound on the second dimension and its strict inequality with the third are separate antecedents.",
+      "nonvacuity": "The pair consisting of two and three satisfies the premises and is included in Table Twelve.",
+      "quantifiers": "Every pair of second and third dimensions is quantified before defining the coordinate space and invariants.",
+      "scope_and_credit": "Buniy, Feger, and Kephart explicitly state this branch as the second clause of Conjecture Three dot Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The paper starts its basis indices at one, and the Lean indices start at zero. Each factor has the same number of indices in both conventions.",
+      "clause": "product-coordinates",
+      "conclusion": "The source tensor and the Lean coordinate array give the same coefficients for the following contractions and the length count.",
+      "definitions": "The function type gives coordinates in the fixed product basis used in the first equation on page four.",
+      "dependencies": "The correspondence uses the fixed product basis of the source and the product of finite index types in the target.",
+      "hypotheses": "The coefficient field is complex, and the three index sets have the specified dimensions in order.",
+      "nonvacuity": "These finite coordinate types contain all complex arrays of the given shape, including arrays with nonzero coefficients.",
+      "quantifiers": "At each allowed pair, an array gives a complex coefficient at every triple of finite indices.",
+      "scope_and_credit": "The coordinate convention comes from the first equation in Section Two of the Buniy, Feger, and Kephart preprint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The third map uses the third input index across all dimension pairs. The contraction in the third appendix equation is along the third factor.",
+      "clause": "flattening-kernels",
+      "conclusion": "The kernels of these three maps supply the first three dimensions, at target lines thirty-seven through thirty-nine.",
+      "definitions": "Each map sums along its own factor, multiplying the fixed tensor coefficient by the corresponding input vector coordinate.",
+      "dependencies": "The first three equations of Appendix A give the contractions. The third prints a second index on the input coordinate, whose index is the third by the sum, the retained indices and the companion equations.",
+      "hypotheses": "The input vector ranges over its complex factor and the coordinates are multiplied by ordinary complex multiplication.",
+      "nonvacuity": "Each of these kernels is a finite-dimensional complex vector space containing the zero vector.",
+      "quantifiers": "Each flattening fixes the parameter state and has an output coordinate for every pair of indices complementary to its contracted factor.",
+      "scope_and_credit": "These flattenings implement the source authors’ three single-factor algebraic invariants.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every ordered pair is included, including equal free indices. Each contracted range keeps its own size.",
+      "clause": "joint-kernel",
+      "conclusion": "The product map kernel consists of the common solutions of the three blocks. Its complex dimension is the fourth invariant.",
+      "definitions": "Each block contracts over the other two factors. The primed index belongs to the unknown array. The three blocks are combined in a single product map.",
+      "dependencies": "The fourth through sixth equations of Appendix A give the blocks. The sentence after the sixth identifies their joint-kernel dimension.",
+      "hypotheses": "The unknown array has the same shape as the fixed parameter array. Primed indices have the ranges of their unprimed counterparts.",
+      "nonvacuity": "The zero array belongs to the simultaneous kernel for every parameter state, and this kernel has a well-defined complex dimension.",
+      "quantifiers": "Each block imposes an equation for every ordered pair of free indices of its own factor.",
+      "scope_and_credit": "This clause formalizes the authors’ fourth tripartite invariant with their complex bilinear contractions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The comparison space is the entire tensor space, including the zero array. The minima may have positive values.",
+      "clause": "maximal-class",
+      "conclusion": "The four comparisons are equivalent to attaining the four global least values at the candidate array.",
+      "definitions": "Membership means that the same state simultaneously minimizes all four complex kernel dimensions.",
+      "dependencies": "The predicate uses Definition Two dot One on page five and all four kernel dimensions defined immediately above it.",
+      "hypotheses": "All four invariants are evaluated on the same candidate and the same arbitrary comparison state in the fixed coordinate space.",
+      "nonvacuity": "The separate attainment conjunct establishes a member if the proposition holds. Membership alone leaves emptiness possible.",
+      "quantifiers": "For each candidate state, the four inequalities must hold against every complex array of the same shape.",
+      "scope_and_credit": "The source authors’ tripartite maximally entangled class is defined by simultaneous minimization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero array has length zero, and individual zero coordinates contribute nothing to the count.",
+      "clause": "coordinate-length",
+      "conclusion": "The count is the natural number used in both clauses expressing the proposed minimum.",
+      "definitions": "Length is the cardinality of the finite set of positions having nonzero complex coefficients.",
+      "dependencies": "Page nine defines length before equation two. The target filters coordinate indices by nonzero value and takes their cardinality.",
+      "hypotheses": "The chosen product basis supplies all the coordinates of the state at the specified dimensions.",
+      "nonvacuity": "The support count is defined at every permitted dimension pair because each index set is finite.",
+      "quantifiers": "For any array, the count ranges over each triple in the fixed product basis exactly once.",
+      "scope_and_credit": "This is the notion of length applied by the original authors to the maximally entangled class.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An attaining state is required even when the second dimension is two and when the third dimension exceeds twice the second.",
+      "clause": "minimum-attainment",
+      "conclusion": "The witness length equals the asserted number, realizing the proposed minimum within the class.",
+      "definitions": "The proposed minimum is twice the second dimension and is measured by the coordinate support count.",
+      "dependencies": "Page nine defines the minimum over the class. Page eighteen assigns a value to that minimum in the second clause.",
+      "hypotheses": "The witness belongs to the class determined by the four minima at this same pair of dimensions.",
+      "nonvacuity": "The explicit existential supplies the class member and the attainment implicit in the expression for the minimum.",
+      "quantifiers": "For every allowed pair, there exists a member of the corresponding class with the asserted length.",
+      "scope_and_credit": "This is the existence obligation contained in the original authors’ second exact minimum clause.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The full dimension range is included, regardless of how large the third dimension is.",
+      "clause": "minimum-lower-bound",
+      "conclusion": "The asserted number is at most each member’s length. Together with the witness, this characterizes the claimed minimum.",
+      "definitions": "The length is the coordinate support count. The comparator is twice the second local dimension.",
+      "dependencies": "The lower-bound direction follows from equation two on page nine and the given value in Conjecture Three dot Four.",
+      "hypotheses": "The implication applies to each array that attains all four ambient minima at this dimension pair.",
+      "nonvacuity": "The universal conjunct is paired with an attaining member, so the full proposition requires a nonempty class.",
+      "quantifiers": "For every permitted pair and every member of its class, the length satisfies the stated lower bound.",
+      "scope_and_credit": "The bound is the second-clause bound of the three original authors. The catalogued third-clause bound concerns a disjoint dimension domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2325f0c68ee011e2a38fec5bbb19ae030bf0cd71920780fffd7ae85a6b639bad",
+  "repository": "lean4human/L4H-20261211-065800-634B-ShortestLengthForQubitAndUnequalQudits",
+  "reviewer_operation": "site-review-5pOHjazLdyJsf3euNHr5xBfjpiFMxjjiikOtNcd9pig",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second clause of Conjecture Three dot Four fixes an exact minimum for every admitted pair of unequal trailing dimensions. The audit covers those dimension hypotheses, fixed product coordinates, all six contractions, all four complex kernel dimensions, simultaneous class membership, coordinate support size, attainment and the lower bound on the whole class. The other dimension branches and the principal-invariant conjecture have separate source statements.",
+  "source_digest": "c181be365c2e4ae8f382b8e8a7181483f8a2097d2776f21046e14ab796fcaf62",
+  "target_id": "proposition"
+}
