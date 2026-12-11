@@ -24,6 +24,30 @@
           "value": "确定一个量子比特与两个不等维子系统组成的三部系统中，最大纠缠类成员在张量积基下的最少非零坐标数。"
         }
       },
+      "review": {
+        "boundary_cases": "The second dimension can equal two. Equal trailing dimensions are in the first clause. The third dimension has no upper bound. Table Twelve includes the case with second dimension two and third dimension five.",
+        "correspondence": {
+          "conclusion": "For every allowed pair, a member attains twice the second dimension as its length, and every member has length at least that number.",
+          "correspondence": "The Lean statement uses finite index types and linear maps given by finite contractions. The product map combines three blocks into a single joint kernel. The two final conjuncts express attainment and the universal lower bound.",
+          "definitions": "Page four fixes a product basis. Page five defines the maximally entangled class by simultaneous minimization. Page nine defines length and its minimum. The contractions on page twenty-six give the four complex kernel dimensions.",
+          "hypotheses": "The second and third dimensions are ordered integers. The second is at least two and the third is strictly larger. The coordinate field is complex and the product basis is fixed.",
+          "reviewer": "site-review-5pOHjazLdyJsf3euNHr5xBfjpiFMxjjiikOtNcd9pig",
+          "scope": "The original authors state the second clause separately from the equal trailing dimensions in the first clause and from the three dimensions at least three in the third clause.",
+          "source_statement": "Conjecture Three dot Four on page eighteen of the first arXiv version has three clauses. The second gives the least length for a qubit and two subsystems with strictly unequal dimensions."
+        },
+        "dependencies": "The target defines the coordinate space, contractions, complex kernel dimensions, class membership and length using Mathlib structures. The source conjectures on typical states and the principal invariant are separate claims.",
+        "domains": "Natural dimensions with the frozen inequalities give the admitted integer pairs. Complex arrays range over the full tensor coordinate space at each pair. Each finite index is reindexed from the one-based paper coordinates.",
+        "evidence": {
+          "audit_sha256": "ed81ccf2cbc1aac6b8a4ed0a0c4545be846f199b7fc9828a5d8a30bab5483bb2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2325f0c68ee011e2a38fec5bbb19ae030bf0cd71920780fffd7ae85a6b639bad"
+        },
+        "nonvacuity": "Definition Two dot One discusses possible empty classes in general. The first conjunct requires a class member of the claimed length for every admissible pair, giving the attainment implicit in the original minimum.",
+        "preparer": "site-publication-83508169428db96f290ae93dfd060285f9c0d968",
+        "reviewer": "site-review-5pOHjazLdyJsf3euNHr5xBfjpiFMxjjiikOtNcd9pig",
+        "source_sha256": "c181be365c2e4ae8f382b8e8a7181483f8a2097d2776f21046e14ab796fcaf62",
+        "target_digest": "ba1258bb00e0b3ced62ac8df6ba29d903231488a7af81a0b2dd5d16190990ecf"
+      },
       "source": {
         "authors": [
           "Roman V. Buniy",
@@ -36,7 +60,7 @@
         "revision": "83508169428db96f290ae93dfd060285f9c0d968",
         "sha256": "c181be365c2e4ae8f382b8e8a7181483f8a2097d2776f21046e14ab796fcaf62"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ba1258bb00e0b3ced62ac8df6ba29d903231488a7af81a0b2dd5d16190990ecf"
     }
   }
