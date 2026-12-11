@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-065800-634B-ShortestLengthForQubitAndUnequalQudits",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every pair of integers $d_2,d_3$ with $2\\le d_2<d_3$, set $D=(2,d_2,d_3)$. Let $C_D$ be the maximally entangled class defined by the four kernel dimensions below, and let $L_D$ be the least number of nonzero coordinates in the chosen product basis among states in $C_D$. The conjecture is\n$$L_{(2,d_2,d_3)}=2d_2.$$\n\nIn other words, for each such pair there is a state in $C_D$ with exactly $2d_2$ nonzero coordinates, and every state in $C_D$ has at least $2d_2$ nonzero coordinates.",
+          "title": "Shortest length in the maximally entangled class of a qubit and two qudits of unequal dimensions",
+          "value": "Determines the least number of nonzero product-basis coordinates in the maximally entangled class for a qubit and two subsystems of unequal dimensions."
+        },
+        "zh": {
+          "statement": "对每对满足 $2\\le d_2<d_3$ 的整数 $d_2,d_3$，令 $D=(2,d_2,d_3)$。令 $C_D$ 为下文按四个核维数定义的最大纠缠类，$L_D$ 为该类成员在选定的张量积基下非零坐标数的最小值。猜想为\n$$L_{(2,d_2,d_3)}=2d_2.$$\n\n也就是说，对每一对这样的维数，$C_D$ 中都有一个恰有 $2d_2$ 个非零坐标的态，而且 $C_D$ 中的每个态都至少有 $2d_2$ 个非零坐标。",
+          "title": "一个量子比特与两个不等维子系统的最大纠缠类的最短长度",
+          "value": "确定一个量子比特与两个不等维子系统组成的三部系统中，最大纠缠类成员在张量积基下的最少非零坐标数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roman V. Buniy",
+          "Robert P. Feger",
+          "Thomas W. Kephart"
+        ],
+        "locator": "First arXiv version. Page eighteen, Section Three, subsection C, the second clause of Conjecture Three dot Four.",
+        "path": "README.md",
+        "prior_credit": "The conjecture is due to Roman V. Buniy, Robert P. Feger, and Thomas W. Kephart.",
+        "revision": "83508169428db96f290ae93dfd060285f9c0d968",
+        "sha256": "c181be365c2e4ae8f382b8e8a7181483f8a2097d2776f21046e14ab796fcaf62"
+      },
+      "state": "preparing",
+      "target_digest": "ba1258bb00e0b3ced62ac8df6ba29d903231488a7af81a0b2dd5d16190990ecf"
+    }
+  }
 }
